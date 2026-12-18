@@ -1,0 +1,5 @@
+QA Testing Notes
+
+1. Test login functionality.
+2. Test registration functionality.
+3. Test password reset functionality.
