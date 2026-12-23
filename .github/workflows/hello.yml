@@ -1,0 +1,10 @@
+name: First QA Workflow
+on: [push, workflow_dispatch]
+permissions:
+ contents: read
+jobs:
+ hello:
+ runs-on: ubuntu-latest
+ steps:
+ - name: Print message
+ run: echo "Hello, QA Engineer!"
